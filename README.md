@@ -22,10 +22,12 @@ broom
 Each tool has a cask in [`Casks/`](Casks), written by the tool's own
 release, so the version here is the latest release.
 
-| Install | What you get | Platforms |
-|---|---|---|
-| `brew install adzpm/tap/broom` | [broom](https://github.com/adzpm/broom), a terminal cleaner for macOS that asks before it removes anything | macOS, Apple silicon and Intel |
-| `brew install adzpm/tap/edgeemu` | [edgeemu](https://github.com/adzpm/edgeemu-cli), a search of the ROM catalog at edgeemu.net | macOS and Linux, arm64 and amd64 |
+- **[broom](https://github.com/adzpm/broom)**, a terminal cleaner for macOS
+  that asks before it removes anything. macOS, Apple silicon and Intel.
+  `brew install adzpm/tap/broom`
+- **[edgeemu](https://github.com/adzpm/edgeemu-cli)**, a search of the ROM
+  catalog at edgeemu.net. macOS and Linux, arm64 and amd64.
+  `brew install adzpm/tap/edgeemu`
 
 ## Installation
 
