@@ -9,8 +9,8 @@
   <a href="Casks"><img src="https://img.shields.io/badge/brew-adzpm%2Ftap-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="brew: adzpm/tap"></a>
 </p>
 
-The Homebrew tap for the command-line tools of adzpm. Add it once, and
-`brew` installs and updates them like any other package.
+The Homebrew tap for the command-line tools of adzpm. Name the tap in the
+install command, and `brew` installs and updates them like any other package.
 
 ```sh
 brew install adzpm/tap/broom
