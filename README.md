@@ -6,7 +6,9 @@
     <img src=".github/assets/banner-light.svg" width="830" alt="homebrew-tap: Install adzpm tools with Homebrew">
   </picture>
   <br>
-  <a href="Casks"><img src="https://img.shields.io/badge/brew-adzpm%2Ftap-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="brew: adzpm/tap"></a>
+  <a href="https://github.com/topics/homebrew"><img src="https://img.shields.io/badge/Homebrew-15803D?style=flat" alt="Homebrew"></a>
+  <a href="https://github.com/topics/homebrew-cask"><img src="https://img.shields.io/badge/Casks-15803D?style=flat" alt="Casks"></a>
+  <a href="Casks"><img src="https://img.shields.io/badge/brew-adzpm%2Ftap-EEEEFB?labelColor=1A1AC8&amp;style=flat" alt="brew: adzpm/tap"></a>
 </p>
 
 The Homebrew tap for the command-line tools of adzpm. Name the tap in the
@@ -56,4 +58,4 @@ tool go to the issues of its own repository.
 
 ---
 
-<a href="https://adz.pm"><img src=".github/assets/footer.svg" alt="adzpm · adz.pm"></a>
+[adz.pm](https://adz.pm)
